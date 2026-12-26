@@ -1,0 +1,5 @@
+- [ ] Correct Hindi, Kannada and English input, font alignment and ruling without redesigning the editor.
+- [ ] Verify saving and export of every notebook page, including drawings.
+- [ ] Complete single-ruled quick starts and basic Hindi/Kannada grammar starters from the previous request.
+- [ ] Add one Mathematics section with all 13 topics, worked examples, practice and interactive diagrams.
+- [ ] Verify navigation, classroom tools and fix application errors; keep Kindergarten out.
