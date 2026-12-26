@@ -2923,3 +2923,14 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+## GitHub Pages deployment
+
+The workflow in `.github/workflows/deploy.yml` builds and deploys `dist/` whenever
+changes are pushed to `main`. In the repository settings, set **Pages → Build and
+deployment → Source** to **GitHub Actions**.
+
+The deployed site uses `jainsainotes.gmitech.in` from `public/CNAME`. At your DNS
+provider, create a CNAME record for `jainsainotes` pointing to
+`ruhanshaik.github.io`, then add or confirm the same custom domain in the
+repository's **Pages** settings and enable HTTPS when available.

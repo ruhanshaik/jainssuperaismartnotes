@@ -3,14 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F4F5F2" />
+    <meta
+      name="description"
+      content="Smart digital notebook and teaching board for Jains International School."
+    />
+    <title>JIS Smart Notes</title>
+    <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Sans+Kannada:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Dancing+Script&family=Sacramento&family=Homemade+Apple&family=Patrick+Hand&family=Kalam:wght@300;400;700&family=Indie+Flower&family=Shadows+Into+Light&family=Architects+Daughter&family=Gloria+Hallelujah&family=Schoolbell&family=Coming+Soon&family=Just+Another+Hand&family=Reenie+Beanie&family=Nanum+Pen+Script&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif+Devanagari&family=Noto+Sans+Kannada:wght@400;500;600&family=Noto+Serif+Kannada&display=swap"
       rel="stylesheet"
     />
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      const redirectPath = new URLSearchParams(window.location.search).get("p");
+      if (redirectPath && redirectPath.startsWith("/") && !redirectPath.startsWith("//")) {
+        window.history.replaceState(null, "", redirectPath);
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
